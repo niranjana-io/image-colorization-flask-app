@@ -9,7 +9,7 @@ A Flask-based web application that converts grayscale images into color using a 
 * Upload grayscale images through a web interface
 * Automatic colorization using a pretrained CNN model
 * Interactive slider for real-time comparison between original and colorized images
-* Download colorized outputs
+* Download colorized results
 * User authentication and image history using SQLite
 
 ---
@@ -72,9 +72,9 @@ http://127.0.0.1:5000/
 
 ## Model Files
 
-This project uses a pretrained colorization model.
+The `.caffemodel` file is not included due to size limitations.
 
-If not included, download from:
+Download it from:
 https://github.com/richzhang/colorization/tree/caffe
 
 Place the following files inside the `models/` directory:
@@ -85,7 +85,7 @@ Place the following files inside the `models/` directory:
 
 ---
 
-## 🗄️ Database
+## Database
 
 The SQLite database (`users.db`) is automatically created when the app runs for the first time.
 
